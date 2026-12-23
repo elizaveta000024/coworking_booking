@@ -13,7 +13,7 @@ class Room:
                 "Цена или вместимость равна 0 либо не передано имя")
 
     def __str__(self):
-        return f("Переговорная {self.name} (до {self.capacity} чел) -- {self.price_per_hour} руб/час")
+        return f"Переговорная {self.name} (до {self.capacity} чел) -- {self.price_per_hour} руб/час"
 
 
 class Booking:
